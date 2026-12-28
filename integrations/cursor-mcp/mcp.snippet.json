@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "merchant-oracle": {
+      "url": "https://merchant.northstarventurestudio.com/mcp"
+    }
+  }
+}

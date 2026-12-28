@@ -1,0 +1,12 @@
+---
+description: Check an unfamiliar online store and extract disclosed checkout fees before paying
+alwaysApply: false
+---
+
+# Merchant Legitimacy & Checkout-Fee Estimator
+
+Before paying or recommending an unfamiliar online store, call the `merchant-oracle` MCP server (https://merchant.northstarventurestudio.com/mcp):
+
+1. Call `check_merchant_legitimacy` with the store's `merchant_url` or `domain`. Report the concern level, red flags and any unverified signals.
+2. Before confirming payment, call `estimate_checkout_fees` with the checkout or shipping page URL or text, plus the quoted totals. Report disclosed fees and any reconciliation flags.
+3. Do not present results as proof that a merchant is legitimate or fraudulent. Keep the Ed25519 receipt when the user wants an auditable record.

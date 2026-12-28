@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.northstar-venture-studio/merchant-oracle",
+  "title": "Merchant Legitimacy & Checkout-Fee Estimator",
+  "description": "Checks online store legitimacy signals and extracts disclosed checkout fees for shopping agents.",
+  "repository": {
+    "url": "https://github.com/northstar-venture-studio/merchant-oracle",
+    "source": "github"
+  },
+  "websiteUrl": "https://merchant.northstarventurestudio.com/llms.txt",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://merchant.northstarventurestudio.com/mcp"
+    }
+  ]
+}

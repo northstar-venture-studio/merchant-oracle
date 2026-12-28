@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "merchant-oracle": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://merchant.northstarventurestudio.com/mcp"
+      ]
+    }
+  }
+}
