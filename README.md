@@ -1,5 +1,7 @@
 # Merchant Legitimacy & Checkout-Fee Estimator
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-northstar-venture-studio-merchant-oracle-b361f84c/badge.svg)](https://www.tensorblock.co/mcp/servers/github-northstar-venture-studio-merchant-oracle-b361f84c)
+
 Deterministic merchant legitimacy signals and checkout-fee estimates for shopping agents, before they pay an unfamiliar online store.
 
 - **`check_merchant_legitimacy`**: takes a public https `merchant_url` or a bare `domain` and collects public signals about the storefront: domain registration date and age from RDAP, https/TLS reachability and http-to-https redirection, presence of contact, returns/refund, privacy and terms pages, schema.org structured data, and recognition as a known major marketplace or retailer. Returns a 0-100 signal score, a per-signal breakdown, a concern level (`LOWER_CONCERN`, `MIXED`, `ELEVATED_CONCERN` or `UNVERIFIED`), red flags and positive signals.
